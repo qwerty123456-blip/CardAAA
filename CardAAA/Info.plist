@@ -37,5 +37,7 @@
 	<array>
 		<string>arm64</string>
 	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>CardAAA 需要使用相机来识别牌面。</string>
 </dict>
 </plist>

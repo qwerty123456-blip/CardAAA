@@ -9,7 +9,12 @@ import SwiftUI
 struct CardAAAApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            TabView {
+                RecognizeView()
+                    .tabItem { Label("识别", systemImage: "camera.viewfinder") }
+                ContentView()
+                    .tabItem { Label("自检", systemImage: "cpu") }
+            }
         }
     }
 }

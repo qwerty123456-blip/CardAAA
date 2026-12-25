@@ -13,6 +13,7 @@
 		B00000040000000000000001 /* Models in Resources */ = {isa = PBXBuildFile; fileRef = F00000040000000000000001 /* Models */; };
 		B00000050000000000000001 /* Data in Resources */ = {isa = PBXBuildFile; fileRef = F00000050000000000000001 /* Data */; };
 		B00000060000000000000001 /* RuleLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000070000000000000001 /* RuleLibrary.swift */; };
+		B00000070000000000000001 /* RecognizeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000080000000000000001 /* RecognizeView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +25,7 @@
 		F00000050000000000000001 /* Data */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Data; sourceTree = "<group>"; };
 		F00000060000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		F00000070000000000000001 /* RuleLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleLibrary.swift; sourceTree = "<group>"; };
+		F00000080000000000000001 /* RecognizeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecognizeView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,6 +57,7 @@
 				F00000050000000000000001 /* Data */,
 				F00000060000000000000001 /* Info.plist */,
 				F00000070000000000000001 /* RuleLibrary.swift */,
+				F00000080000000000000001 /* RecognizeView.swift */,
 			);
 			path = CardAAA;
 			sourceTree = "<group>";
@@ -141,6 +144,7 @@
 				B00000020000000000000001 /* A167Engine.swift in Sources */,
 				B00000030000000000000001 /* ExtraModelRunner.swift in Sources */,
 				B00000060000000000000001 /* RuleLibrary.swift in Sources */,
+				B00000070000000000000001 /* RecognizeView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
