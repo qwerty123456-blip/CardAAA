@@ -74,7 +74,9 @@ struct ContentView: View {
         running = true
         results = []
         DispatchQueue.global(qos: .userInitiated).async {
-            let lines = A167Engine.shared.selfTest()
+            var lines = A167Engine.shared.selfTest()
+            let rules = RuleLibrary.reportRules()
+            lines.append("规则库: reportRules \(rules.count) 条, game_rules \(RuleLibrary.allGameRuleNumbers().count) 个")
             DispatchQueue.main.async {
                 results = lines
                 status = lines.first ?? ""

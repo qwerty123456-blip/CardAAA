@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <Scheme
    LastUpgradeVersion = "1500"
    version = "1.7">
@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "T00000010000000000000001"
+               BlueprintIdentifier = "E00000010000000000000001"
                BuildableName = "CardAAA.app"
                BlueprintName = "CardAAA"
                ReferencedContainer = "container:CardAAA.xcodeproj">
@@ -44,7 +44,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "T00000010000000000000001"
+            BlueprintIdentifier = "E00000010000000000000001"
             BuildableName = "CardAAA.app"
             BlueprintName = "CardAAA"
             ReferencedContainer = "container:CardAAA.xcodeproj">
@@ -61,7 +61,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "T00000010000000000000001"
+            BlueprintIdentifier = "E00000010000000000000001"
             BuildableName = "CardAAA.app"
             BlueprintName = "CardAAA"
             ReferencedContainer = "container:CardAAA.xcodeproj">
