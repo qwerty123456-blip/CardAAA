@@ -1,0 +1,41 @@
+name: iOS CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-simulator:
+    name: Build (unsigned simulator)
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build for simulator (unsigned)
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project CardAAA.xcodeproj \
+            -scheme CardAAA \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            build 2>&1 | tee build.log
+
+      - name: List built products
+        run: ls -la build/Build/Products/Debug-iphonesimulator/ || true
+
+      - name: Upload build log
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-build-log
+          path: build.log

@@ -1,0 +1,393 @@
+{
+ "来源": "乾镜(AAAA) MyConfigDB",
+ "name": "常规三公[310]",
+ "play_number": "310",
+ "intro": "扑克张数：54张，52张，48张三公\r\n1）最大：三个公组合：KKK>QQQ>JJJ\r\n2）次大：三个混合公（任意JQK王）同是混公比最大牌\r\n3）无三公混公比点数（点数是指三张牌点数相加的总点数取个位数的值），9最大，0最小（K、Q、J、10为0点）\r\n4）无三公混公比点数，同点的情况下比公数，例如：双公9点>单公9点、\r\n5）无三公混公比点数，同点同公的情况下比最大牌 K最大，1最小",
+ "peopleNum": 4,
+ "打色": {
+  "xDaSeValue": 1,
+  "yDaSeValue": 10,
+  "zDaSeValue": 20
+ },
+ "useCardArray": [
+  {
+   "isSelect": true,
+   "cardType": 0,
+   "cardNum": 1,
+   "name": "1A",
+   "cardName": "♠️1"
+  },
+  {
+   "isSelect": true,
+   "cardType": 0,
+   "cardNum": 2,
+   "cardName": "♠️2",
+   "name": "2A"
+  },
+  {
+   "isSelect": true,
+   "cardName": "♠️3",
+   "cardNum": 3,
+   "cardType": 0,
+   "name": "3A"
+  },
+  {
+   "cardName": "♠️4",
+   "isSelect": true,
+   "cardType": 0,
+   "name": "4A",
+   "cardNum": 4
+  },
+  {
+   "name": "5A",
+   "isSelect": true,
+   "cardType": 0,
+   "cardName": "♠️5",
+   "cardNum": 5
+  },
+  {
+   "cardName": "♠️6",
+   "cardNum": 6,
+   "isSelect": true,
+   "cardType": 0,
+   "name": "6A"
+  },
+  {
+   "cardNum": 7,
+   "isSelect": true,
+   "name": "7A",
+   "cardName": "♠️7",
+   "cardType": 0
+  },
+  {
+   "cardName": "♠️8",
+   "cardNum": 8,
+   "cardType": 0,
+   "name": "8A",
+   "isSelect": true
+  },
+  {
+   "cardName": "♠️9",
+   "name": "9A",
+   "isSelect": true,
+   "cardType": 0,
+   "cardNum": 9
+  },
+  {
+   "cardNum": 10,
+   "isSelect": true,
+   "cardType": 0,
+   "cardName": "♠️10",
+   "name": "10A"
+  },
+  {
+   "cardNum": 11,
+   "name": "JA",
+   "isSelect": true,
+   "cardName": "♠️J",
+   "cardType": 0
+  },
+  {
+   "isSelect": true,
+   "cardName": "♠️Q",
+   "cardNum": 12,
+   "cardType": 0,
+   "name": "QA"
+  },
+  {
+   "cardName": "♠️K",
+   "isSelect": true,
+   "name": "KA",
+   "cardNum": 13,
+   "cardType": 0
+  },
+  {
+   "cardNum": 1,
+   "cardName": "♥️1",
+   "name": "1B",
+   "cardType": 1,
+   "isSelect": true
+  },
+  {
+   "isSelect": true,
+   "cardNum": 2,
+   "cardName": "♥️2",
+   "cardType": 1,
+   "name": "2B"
+  },
+  {
+   "name": "3B",
+   "cardType": 1,
+   "cardNum": 3,
+   "isSelect": true,
+   "cardName": "♥️3"
+  },
+  {
+   "isSelect": true,
+   "cardNum": 4,
+   "cardType": 1,
+   "name": "4B",
+   "cardName": "♥️4"
+  },
+  {
+   "name": "5B",
+   "cardNum": 5,
+   "cardName": "♥️5",
+   "isSelect": true,
+   "cardType": 1
+  },
+  {
+   "cardName": "♥️6",
+   "cardType": 1,
+   "name": "6B",
+   "isSelect": true,
+   "cardNum": 6
+  },
+  {
+   "cardName": "♥️7",
+   "cardNum": 7,
+   "name": "7B",
+   "isSelect": true,
+   "cardType": 1
+  },
+  {
+   "name": "8B",
+   "cardName": "♥️8",
+   "isSelect": true,
+   "cardNum": 8,
+   "cardType": 1
+  },
+  {
+   "name": "9B",
+   "cardNum": 9,
+   "isSelect": true,
+   "cardType": 1,
+   "cardName": "♥️9"
+  },
+  {
+   "name": "10B",
+   "cardName": "♥️10",
+   "cardType": 1,
+   "isSelect": true,
+   "cardNum": 10
+  },
+  {
+   "cardName": "♥️J",
+   "cardType": 1,
+   "cardNum": 11,
+   "name": "JB",
+   "isSelect": true
+  },
+  {
+   "isSelect": true,
+   "cardType": 1,
+   "cardName": "♥️Q",
+   "name": "QB",
+   "cardNum": 12
+  },
+  {
+   "cardNum": 13,
+   "cardName": "♥️K",
+   "cardType": 1,
+   "isSelect": true,
+   "name": "KB"
+  },
+  {
+   "isSelect": true,
+   "cardType": 2,
+   "cardNum": 1,
+   "cardName": "♣️1",
+   "name": "1C"
+  },
+  {
+   "cardType": 2,
+   "name": "2C",
+   "isSelect": true,
+   "cardNum": 2,
+   "cardName": "♣️2"
+  },
+  {
+   "name": "3C",
+   "cardName": "♣️3",
+   "cardType": 2,
+   "isSelect": true,
+   "cardNum": 3
+  },
+  {
+   "cardName": "♣️4",
+   "isSelect": true,
+   "cardNum": 4,
+   "cardType": 2,
+   "name": "4C"
+  },
+  {
+   "cardType": 2,
+   "isSelect": true,
+   "cardNum": 5,
+   "cardName": "♣️5",
+   "name": "5C"
+  },
+  {
+   "cardName": "♣️6",
+   "cardType": 2,
+   "cardNum": 6,
+   "isSelect": true,
+   "name": "6C"
+  },
+  {
+   "cardType": 2,
+   "cardName": "♣️7",
+   "name": "7C",
+   "isSelect": true,
+   "cardNum": 7
+  },
+  {
+   "name": "8C",
+   "isSelect": true,
+   "cardName": "♣️8",
+   "cardNum": 8,
+   "cardType": 2
+  },
+  {
+   "cardNum": 9,
+   "isSelect": true,
+   "cardName": "♣️9",
+   "cardType": 2,
+   "name": "9C"
+  },
+  {
+   "isSelect": true,
+   "name": "10C",
+   "cardType": 2,
+   "cardNum": 10,
+   "cardName": "♣️10"
+  },
+  {
+   "isSelect": true,
+   "name": "JC",
+   "cardNum": 11,
+   "cardName": "♣️J",
+   "cardType": 2
+  },
+  {
+   "cardNum": 12,
+   "cardName": "♣️Q",
+   "name": "QC",
+   "isSelect": true,
+   "cardType": 2
+  },
+  {
+   "isSelect": true,
+   "cardName": "♣️K",
+   "cardType": 2,
+   "cardNum": 13,
+   "name": "KC"
+  },
+  {
+   "cardNum": 1,
+   "cardName": "♦️1",
+   "cardType": 3,
+   "name": "1D",
+   "isSelect": true
+  },
+  {
+   "isSelect": true,
+   "cardType": 3,
+   "cardNum": 2,
+   "name": "2D",
+   "cardName": "♦️2"
+  },
+  {
+   "isSelect": true,
+   "cardType": 3,
+   "cardNum": 3,
+   "cardName": "♦️3",
+   "name": "3D"
+  },
+  {
+   "cardType": 3,
+   "name": "4D",
+   "cardNum": 4,
+   "isSelect": true,
+   "cardName": "♦️4"
+  },
+  {
+   "isSelect": true,
+   "cardNum": 5,
+   "cardType": 3,
+   "cardName": "♦️5",
+   "name": "5D"
+  },
+  {
+   "name": "6D",
+   "isSelect": true,
+   "cardNum": 6,
+   "cardName": "♦️6",
+   "cardType": 3
+  },
+  {
+   "name": "7D",
+   "cardName": "♦️7",
+   "cardType": 3,
+   "isSelect": true,
+   "cardNum": 7
+  },
+  {
+   "isSelect": true,
+   "cardNum": 8,
+   "cardName": "♦️8",
+   "cardType": 3,
+   "name": "8D"
+  },
+  {
+   "cardType": 3,
+   "name": "9D",
+   "cardName": "♦️9",
+   "isSelect": true,
+   "cardNum": 9
+  },
+  {
+   "isSelect": true,
+   "name": "10D",
+   "cardType": 3,
+   "cardName": "♦️10",
+   "cardNum": 10
+  },
+  {
+   "cardNum": 11,
+   "name": "JD",
+   "cardName": "♦️J",
+   "isSelect": true,
+   "cardType": 3
+  },
+  {
+   "isSelect": true,
+   "cardName": "♦️Q",
+   "cardType": 3,
+   "name": "QD",
+   "cardNum": 12
+  },
+  {
+   "cardNum": 13,
+   "cardType": 3,
+   "name": "KD",
+   "isSelect": true,
+   "cardName": "♦️K"
+  },
+  {
+   "cardNum": 14,
+   "cardName": "小王",
+   "cardType": 4,
+   "name": "WA",
+   "isSelect": false
+  },
+  {
+   "isSelect": false,
+   "name": "WB",
+   "cardNum": 15,
+   "cardType": 5,
+   "cardName": "大王"
+  }
+ ],
+ "pokerConfigArray": []
+}

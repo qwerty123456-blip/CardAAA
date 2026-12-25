@@ -1,0 +1,1341 @@
+{
+ "来源": "乾镜(AAAA) MyConfigDB 方案2",
+ "name": "宝子2张9点大[201]",
+ "play_number": "201",
+ "intro": "扑克张数：40张 不分花色\r\n1）用1到10的牌 \r\n2）对10最大>对9>...>对1\r\n3）9点>8点>....0点最小\r\n4)同点同对庄家大",
+ "peopleNum": 4,
+ "打色": {
+  "X": {
+   "key_word": "报最大",
+   "level_id": "16",
+   "content": "",
+   "remark": "报哪家最大",
+   "modified": "1",
+   "id": "384",
+   "report_number": "1",
+   "isSelect": 0,
+   "stat": "2021-11-20 16:11:06",
+   "created": "2021-11-20 16:11:06"
+  },
+  "xDaSeValue": 1,
+  "yDaSeValue": 10,
+  "zDaSeValue": 20
+ },
+ "useCardArray": [
+  {
+   "isSelect": true,
+   "cardName": "♠️1",
+   "cardNum": 1,
+   "cardType": 0,
+   "name": "1A"
+  },
+  {
+   "name": "2A",
+   "cardName": "♠️2",
+   "isSelect": true,
+   "cardNum": 2,
+   "cardType": 0
+  },
+  {
+   "cardNum": 3,
+   "cardType": 0,
+   "isSelect": true,
+   "cardName": "♠️3",
+   "name": "3A"
+  },
+  {
+   "isSelect": true,
+   "name": "4A",
+   "cardNum": 4,
+   "cardName": "♠️4",
+   "cardType": 0
+  },
+  {
+   "name": "5A",
+   "cardNum": 5,
+   "isSelect": true,
+   "cardName": "♠️5",
+   "cardType": 0
+  },
+  {
+   "cardName": "♠️6",
+   "cardNum": 6,
+   "name": "6A",
+   "cardType": 0,
+   "isSelect": true
+  },
+  {
+   "name": "7A",
+   "cardName": "♠️7",
+   "isSelect": true,
+   "cardNum": 7,
+   "cardType": 0
+  },
+  {
+   "name": "8A",
+   "cardType": 0,
+   "isSelect": true,
+   "cardNum": 8,
+   "cardName": "♠️8"
+  },
+  {
+   "cardName": "♠️9",
+   "isSelect": true,
+   "cardType": 0,
+   "cardNum": 9,
+   "name": "9A"
+  },
+  {
+   "name": "10A",
+   "cardName": "♠️10",
+   "cardType": 0,
+   "cardNum": 10,
+   "isSelect": true
+  },
+  {
+   "name": "JA",
+   "cardType": 0,
+   "cardName": "♠️J",
+   "cardNum": 11,
+   "isSelect": false
+  },
+  {
+   "cardType": 0,
+   "cardName": "♠️Q",
+   "cardNum": 12,
+   "isSelect": false,
+   "name": "QA"
+  },
+  {
+   "cardName": "♠️K",
+   "isSelect": false,
+   "name": "KA",
+   "cardType": 0,
+   "cardNum": 13
+  },
+  {
+   "cardType": 1,
+   "cardNum": 1,
+   "cardName": "♥️1",
+   "name": "1B",
+   "isSelect": true
+  },
+  {
+   "isSelect": true,
+   "cardType": 1,
+   "cardName": "♥️2",
+   "cardNum": 2,
+   "name": "2B"
+  },
+  {
+   "isSelect": true,
+   "cardType": 1,
+   "cardNum": 3,
+   "cardName": "♥️3",
+   "name": "3B"
+  },
+  {
+   "cardName": "♥️4",
+   "cardNum": 4,
+   "cardType": 1,
+   "isSelect": true,
+   "name": "4B"
+  },
+  {
+   "cardNum": 5,
+   "cardName": "♥️5",
+   "name": "5B",
+   "isSelect": true,
+   "cardType": 1
+  },
+  {
+   "name": "6B",
+   "cardType": 1,
+   "cardName": "♥️6",
+   "isSelect": true,
+   "cardNum": 6
+  },
+  {
+   "isSelect": true,
+   "name": "7B",
+   "cardNum": 7,
+   "cardType": 1,
+   "cardName": "♥️7"
+  },
+  {
+   "cardType": 1,
+   "isSelect": true,
+   "cardNum": 8,
+   "name": "8B",
+   "cardName": "♥️8"
+  },
+  {
+   "cardName": "♥️9",
+   "isSelect": true,
+   "name": "9B",
+   "cardType": 1,
+   "cardNum": 9
+  },
+  {
+   "cardName": "♥️10",
+   "cardType": 1,
+   "name": "10B",
+   "isSelect": true,
+   "cardNum": 10
+  },
+  {
+   "isSelect": false,
+   "cardNum": 11,
+   "cardName": "♥️J",
+   "cardType": 1,
+   "name": "JB"
+  },
+  {
+   "isSelect": false,
+   "cardType": 1,
+   "cardNum": 12,
+   "name": "QB",
+   "cardName": "♥️Q"
+  },
+  {
+   "cardNum": 13,
+   "isSelect": false,
+   "name": "KB",
+   "cardType": 1,
+   "cardName": "♥️K"
+  },
+  {
+   "cardType": 2,
+   "isSelect": true,
+   "name": "1C",
+   "cardNum": 1,
+   "cardName": "♣️1"
+  },
+  {
+   "cardName": "♣️2",
+   "cardType": 2,
+   "name": "2C",
+   "cardNum": 2,
+   "isSelect": true
+  },
+  {
+   "isSelect": true,
+   "cardType": 2,
+   "name": "3C",
+   "cardNum": 3,
+   "cardName": "♣️3"
+  },
+  {
+   "cardNum": 4,
+   "name": "4C",
+   "cardType": 2,
+   "cardName": "♣️4",
+   "isSelect": true
+  },
+  {
+   "cardName": "♣️5",
+   "name": "5C",
+   "cardNum": 5,
+   "cardType": 2,
+   "isSelect": true
+  },
+  {
+   "cardType": 2,
+   "name": "6C",
+   "isSelect": true,
+   "cardNum": 6,
+   "cardName": "♣️6"
+  },
+  {
+   "cardType": 2,
+   "cardName": "♣️7",
+   "name": "7C",
+   "isSelect": true,
+   "cardNum": 7
+  },
+  {
+   "cardType": 2,
+   "name": "8C",
+   "cardNum": 8,
+   "isSelect": true,
+   "cardName": "♣️8"
+  },
+  {
+   "cardType": 2,
+   "isSelect": true,
+   "name": "9C",
+   "cardNum": 9,
+   "cardName": "♣️9"
+  },
+  {
+   "cardName": "♣️10",
+   "cardType": 2,
+   "name": "10C",
+   "cardNum": 10,
+   "isSelect": true
+  },
+  {
+   "cardName": "♣️J",
+   "cardType": 2,
+   "name": "JC",
+   "cardNum": 11,
+   "isSelect": false
+  },
+  {
+   "name": "QC",
+   "cardNum": 12,
+   "isSelect": false,
+   "cardType": 2,
+   "cardName": "♣️Q"
+  },
+  {
+   "cardType": 2,
+   "isSelect": false,
+   "name": "KC",
+   "cardNum": 13,
+   "cardName": "♣️K"
+  },
+  {
+   "cardType": 3,
+   "cardName": "♦️1",
+   "name": "1D",
+   "isSelect": true,
+   "cardNum": 1
+  },
+  {
+   "cardType": 3,
+   "cardName": "♦️2",
+   "cardNum": 2,
+   "name": "2D",
+   "isSelect": true
+  },
+  {
+   "cardNum": 3,
+   "isSelect": true,
+   "name": "3D",
+   "cardType": 3,
+   "cardName": "♦️3"
+  },
+  {
+   "cardNum": 4,
+   "name": "4D",
+   "isSelect": true,
+   "cardType": 3,
+   "cardName": "♦️4"
+  },
+  {
+   "cardType": 3,
+   "name": "5D",
+   "cardName": "♦️5",
+   "cardNum": 5,
+   "isSelect": true
+  },
+  {
+   "name": "6D",
+   "cardNum": 6,
+   "isSelect": true,
+   "cardName": "♦️6",
+   "cardType": 3
+  },
+  {
+   "cardType": 3,
+   "cardNum": 7,
+   "isSelect": true,
+   "cardName": "♦️7",
+   "name": "7D"
+  },
+  {
+   "isSelect": true,
+   "cardType": 3,
+   "name": "8D",
+   "cardNum": 8,
+   "cardName": "♦️8"
+  },
+  {
+   "cardName": "♦️9",
+   "isSelect": true,
+   "cardType": 3,
+   "name": "9D",
+   "cardNum": 9
+  },
+  {
+   "cardName": "♦️10",
+   "name": "10D",
+   "isSelect": true,
+   "cardType": 3,
+   "cardNum": 10
+  },
+  {
+   "isSelect": false,
+   "cardType": 3,
+   "cardNum": 11,
+   "cardName": "♦️J",
+   "name": "JD"
+  },
+  {
+   "name": "QD",
+   "cardName": "♦️Q",
+   "isSelect": false,
+   "cardType": 3,
+   "cardNum": 12
+  },
+  {
+   "name": "KD",
+   "cardNum": 13,
+   "cardName": "♦️K",
+   "cardType": 3,
+   "isSelect": false
+  },
+  {
+   "cardNum": 14,
+   "cardType": 4,
+   "cardName": "小王",
+   "isSelect": false,
+   "name": "WA"
+  },
+  {
+   "cardType": 5,
+   "name": "WB",
+   "cardNum": 15,
+   "cardName": "大王",
+   "isSelect": false
+  }
+ ],
+ "pokerConfigArray": [
+  {
+   "sortIndex": 0,
+   "card1": {
+    "cardName": "♠️10",
+    "cardType": 0,
+    "isSelect": true,
+    "name": "10A",
+    "cardNum": 10
+   },
+   "card2": {
+    "name": "10A",
+    "cardType": 0,
+    "cardNum": 10,
+    "isSelect": true,
+    "cardName": "♠️10"
+   }
+  },
+  {
+   "card2": {
+    "isSelect": true,
+    "cardName": "♠️9",
+    "cardType": 0,
+    "name": "9A",
+    "cardNum": 9
+   },
+   "card1": {
+    "cardType": 0,
+    "isSelect": true,
+    "cardName": "♠️9",
+    "name": "9A",
+    "cardNum": 9
+   },
+   "sortIndex": 1
+  },
+  {
+   "card1": {
+    "name": "8A",
+    "cardName": "♠️8",
+    "isSelect": true,
+    "cardNum": 8,
+    "cardType": 0
+   },
+   "sortIndex": 2,
+   "card2": {
+    "isSelect": true,
+    "cardNum": 8,
+    "cardName": "♠️8",
+    "name": "8A",
+    "cardType": 0
+   }
+  },
+  {
+   "card1": {
+    "cardName": "♠️7",
+    "cardType": 0,
+    "cardNum": 7,
+    "name": "7A",
+    "isSelect": true
+   },
+   "card2": {
+    "cardNum": 7,
+    "isSelect": true,
+    "cardType": 0,
+    "cardName": "♠️7",
+    "name": "7A"
+   },
+   "sortIndex": 3
+  },
+  {
+   "card2": {
+    "name": "6A",
+    "cardName": "♠️6",
+    "isSelect": true,
+    "cardType": 0,
+    "cardNum": 6
+   },
+   "card1": {
+    "isSelect": true,
+    "name": "6A",
+    "cardType": 0,
+    "cardNum": 6,
+    "cardName": "♠️6"
+   },
+   "sortIndex": 4
+  },
+  {
+   "sortIndex": 5,
+   "card1": {
+    "name": "5A",
+    "cardNum": 5,
+    "isSelect": true,
+    "cardType": 0,
+    "cardName": "♠️5"
+   },
+   "card2": {
+    "cardNum": 5,
+    "name": "5A",
+    "cardType": 0,
+    "cardName": "♠️5",
+    "isSelect": true
+   }
+  },
+  {
+   "card1": {
+    "isSelect": true,
+    "name": "4A",
+    "cardNum": 4,
+    "cardType": 0,
+    "cardName": "♠️4"
+   },
+   "card2": {
+    "cardNum": 4,
+    "name": "4A",
+    "isSelect": true,
+    "cardName": "♠️4",
+    "cardType": 0
+   },
+   "sortIndex": 6
+  },
+  {
+   "card1": {
+    "cardType": 0,
+    "name": "3A",
+    "cardName": "♠️3",
+    "cardNum": 3,
+    "isSelect": true
+   },
+   "card2": {
+    "name": "3A",
+    "cardType": 0,
+    "cardNum": 3,
+    "isSelect": true,
+    "cardName": "♠️3"
+   },
+   "sortIndex": 7
+  },
+  {
+   "card2": {
+    "name": "2A",
+    "cardType": 0,
+    "isSelect": true,
+    "cardName": "♠️2",
+    "cardNum": 2
+   },
+   "sortIndex": 8,
+   "card1": {
+    "cardNum": 2,
+    "isSelect": true,
+    "name": "2A",
+    "cardName": "♠️2",
+    "cardType": 0
+   }
+  },
+  {
+   "sortIndex": 9,
+   "card1": {
+    "cardName": "♠️1",
+    "cardNum": 1,
+    "name": "1A",
+    "isSelect": true,
+    "cardType": 0
+   },
+   "card2": {
+    "isSelect": true,
+    "cardNum": 1,
+    "cardName": "♠️1",
+    "name": "1A",
+    "cardType": 0
+   }
+  },
+  {
+   "sortIndex": 10,
+   "card2": {
+    "cardType": 0,
+    "cardName": "♠️9",
+    "isSelect": true,
+    "name": "9A",
+    "cardNum": 9
+   },
+   "card1": {
+    "cardNum": 10,
+    "isSelect": true,
+    "cardType": 0,
+    "cardName": "♠️10",
+    "name": "10A"
+   }
+  },
+  {
+   "card1": {
+    "cardNum": 1,
+    "name": "1A",
+    "cardName": "♠️1",
+    "isSelect": true,
+    "cardType": 0
+   },
+   "sortIndex": 10,
+   "card2": {
+    "isSelect": true,
+    "name": "8A",
+    "cardType": 0,
+    "cardNum": 8,
+    "cardName": "♠️8"
+   }
+  },
+  {
+   "card2": {
+    "cardType": 0,
+    "cardName": "♠️7",
+    "isSelect": true,
+    "name": "7A",
+    "cardNum": 7
+   },
+   "sortIndex": 10,
+   "card1": {
+    "cardType": 0,
+    "name": "2A",
+    "cardNum": 2,
+    "cardName": "♠️2",
+    "isSelect": true
+   }
+  },
+  {
+   "card1": {
+    "cardType": 0,
+    "isSelect": true,
+    "cardName": "♠️3",
+    "cardNum": 3,
+    "name": "3A"
+   },
+   "sortIndex": 10,
+   "card2": {
+    "cardType": 0,
+    "name": "6A",
+    "isSelect": true,
+    "cardName": "♠️6",
+    "cardNum": 6
+   }
+  },
+  {
+   "card2": {
+    "cardName": "♠️5",
+    "cardNum": 5,
+    "cardType": 0,
+    "isSelect": true,
+    "name": "5A"
+   },
+   "sortIndex": 10,
+   "card1": {
+    "cardNum": 4,
+    "isSelect": true,
+    "cardType": 0,
+    "name": "4A",
+    "cardName": "♠️4"
+   }
+  },
+  {
+   "card1": {
+    "name": "10A",
+    "cardType": 0,
+    "cardNum": 10,
+    "isSelect": true,
+    "cardName": "♠️10"
+   },
+   "card2": {
+    "cardName": "♠️8",
+    "isSelect": true,
+    "name": "8A",
+    "cardNum": 8,
+    "cardType": 0
+   },
+   "sortIndex": 15
+  },
+  {
+   "card2": {
+    "isSelect": true,
+    "name": "7A",
+    "cardType": 0,
+    "cardName": "♠️7",
+    "cardNum": 7
+   },
+   "sortIndex": 15,
+   "card1": {
+    "isSelect": true,
+    "name": "1A",
+    "cardNum": 1,
+    "cardType": 0,
+    "cardName": "♠️1"
+   }
+  },
+  {
+   "card1": {
+    "cardName": "♠️2",
+    "isSelect": true,
+    "name": "2A",
+    "cardType": 0,
+    "cardNum": 2
+   },
+   "sortIndex": 15,
+   "card2": {
+    "cardType": 0,
+    "isSelect": true,
+    "cardNum": 6,
+    "name": "6A",
+    "cardName": "♠️6"
+   }
+  },
+  {
+   "sortIndex": 15,
+   "card2": {
+    "cardNum": 5,
+    "cardType": 0,
+    "isSelect": true,
+    "name": "5A",
+    "cardName": "♠️5"
+   },
+   "card1": {
+    "isSelect": true,
+    "cardName": "♠️3",
+    "cardType": 0,
+    "cardNum": 3,
+    "name": "3A"
+   }
+  },
+  {
+   "card1": {
+    "isSelect": true,
+    "cardNum": 10,
+    "cardType": 0,
+    "name": "10A",
+    "cardName": "♠️10"
+   },
+   "card2": {
+    "name": "7A",
+    "isSelect": true,
+    "cardNum": 7,
+    "cardName": "♠️7",
+    "cardType": 0
+   },
+   "sortIndex": 19
+  },
+  {
+   "card2": {
+    "cardName": "♠️9",
+    "cardType": 0,
+    "isSelect": true,
+    "name": "9A",
+    "cardNum": 9
+   },
+   "card1": {
+    "cardType": 0,
+    "cardNum": 8,
+    "isSelect": true,
+    "cardName": "♠️8",
+    "name": "8A"
+   },
+   "sortIndex": 19
+  },
+  {
+   "card2": {
+    "isSelect": true,
+    "name": "6A",
+    "cardNum": 6,
+    "cardType": 0,
+    "cardName": "♠️6"
+   },
+   "card1": {
+    "cardType": 0,
+    "isSelect": true,
+    "name": "1A",
+    "cardNum": 1,
+    "cardName": "♠️1"
+   },
+   "sortIndex": 19
+  },
+  {
+   "sortIndex": 19,
+   "card2": {
+    "name": "5A",
+    "cardType": 0,
+    "cardName": "♠️5",
+    "cardNum": 5,
+    "isSelect": true
+   },
+   "card1": {
+    "cardNum": 2,
+    "cardName": "♠️2",
+    "isSelect": true,
+    "name": "2A",
+    "cardType": 0
+   }
+  },
+  {
+   "card1": {
+    "cardType": 0,
+    "cardName": "♠️3",
+    "cardNum": 3,
+    "name": "3A",
+    "isSelect": true
+   },
+   "card2": {
+    "cardNum": 4,
+    "name": "4A",
+    "cardName": "♠️4",
+    "cardType": 0,
+    "isSelect": true
+   },
+   "sortIndex": 19
+  },
+  {
+   "sortIndex": 24,
+   "card1": {
+    "name": "10A",
+    "cardType": 0,
+    "cardNum": 10,
+    "isSelect": true,
+    "cardName": "♠️10"
+   },
+   "card2": {
+    "isSelect": true,
+    "name": "6A",
+    "cardType": 0,
+    "cardNum": 6,
+    "cardName": "♠️6"
+   }
+  },
+  {
+   "sortIndex": 24,
+   "card1": {
+    "isSelect": true,
+    "name": "7A",
+    "cardName": "♠️7",
+    "cardType": 0,
+    "cardNum": 7
+   },
+   "card2": {
+    "isSelect": true,
+    "cardType": 0,
+    "cardNum": 9,
+    "cardName": "♠️9",
+    "name": "9A"
+   }
+  },
+  {
+   "card2": {
+    "cardName": "♠️5",
+    "name": "5A",
+    "isSelect": true,
+    "cardType": 0,
+    "cardNum": 5
+   },
+   "sortIndex": 24,
+   "card1": {
+    "cardName": "♠️1",
+    "cardType": 0,
+    "name": "1A",
+    "isSelect": true,
+    "cardNum": 1
+   }
+  },
+  {
+   "sortIndex": 24,
+   "card2": {
+    "name": "4A",
+    "cardName": "♠️4",
+    "cardType": 0,
+    "isSelect": true,
+    "cardNum": 4
+   },
+   "card1": {
+    "isSelect": true,
+    "name": "2A",
+    "cardType": 0,
+    "cardNum": 2,
+    "cardName": "♠️2"
+   }
+  },
+  {
+   "sortIndex": 28,
+   "card1": {
+    "cardName": "♠️10",
+    "isSelect": true,
+    "cardNum": 10,
+    "cardType": 0,
+    "name": "10A"
+   },
+   "card2": {
+    "cardName": "♠️5",
+    "isSelect": true,
+    "cardNum": 5,
+    "name": "5A",
+    "cardType": 0
+   }
+  },
+  {
+   "card1": {
+    "name": "9A",
+    "cardType": 0,
+    "isSelect": true,
+    "cardNum": 9,
+    "cardName": "♠️9"
+   },
+   "card2": {
+    "name": "6A",
+    "isSelect": true,
+    "cardNum": 6,
+    "cardName": "♠️6",
+    "cardType": 0
+   },
+   "sortIndex": 28
+  },
+  {
+   "sortIndex": 28,
+   "card2": {
+    "isSelect": true,
+    "name": "7A",
+    "cardNum": 7,
+    "cardType": 0,
+    "cardName": "♠️7"
+   },
+   "card1": {
+    "cardNum": 8,
+    "cardType": 0,
+    "isSelect": true,
+    "name": "8A",
+    "cardName": "♠️8"
+   }
+  },
+  {
+   "card2": {
+    "isSelect": true,
+    "cardNum": 4,
+    "cardType": 0,
+    "name": "4A",
+    "cardName": "♠️4"
+   },
+   "card1": {
+    "cardName": "♠️1",
+    "cardNum": 1,
+    "name": "1A",
+    "isSelect": true,
+    "cardType": 0
+   },
+   "sortIndex": 28
+  },
+  {
+   "sortIndex": 28,
+   "card2": {
+    "cardType": 0,
+    "name": "3A",
+    "isSelect": true,
+    "cardNum": 3,
+    "cardName": "♠️3"
+   },
+   "card1": {
+    "cardType": 0,
+    "isSelect": true,
+    "cardNum": 2,
+    "cardName": "♠️2",
+    "name": "2A"
+   }
+  },
+  {
+   "card1": {
+    "isSelect": true,
+    "name": "10A",
+    "cardType": 0,
+    "cardNum": 10,
+    "cardName": "♠️10"
+   },
+   "card2": {
+    "cardNum": 4,
+    "cardName": "♠️4",
+    "cardType": 0,
+    "name": "4A",
+    "isSelect": true
+   },
+   "sortIndex": 33
+  },
+  {
+   "sortIndex": 33,
+   "card1": {
+    "isSelect": true,
+    "cardType": 0,
+    "name": "9A",
+    "cardName": "♠️9",
+    "cardNum": 9
+   },
+   "card2": {
+    "isSelect": true,
+    "cardType": 0,
+    "cardName": "♠️5",
+    "name": "5A",
+    "cardNum": 5
+   }
+  },
+  {
+   "sortIndex": 33,
+   "card2": {
+    "name": "6A",
+    "cardName": "♠️6",
+    "cardType": 0,
+    "isSelect": true,
+    "cardNum": 6
+   },
+   "card1": {
+    "cardType": 0,
+    "cardName": "♠️8",
+    "isSelect": true,
+    "name": "8A",
+    "cardNum": 8
+   }
+  },
+  {
+   "sortIndex": 33,
+   "card1": {
+    "name": "1A",
+    "isSelect": true,
+    "cardNum": 1,
+    "cardName": "♠️1",
+    "cardType": 0
+   },
+   "card2": {
+    "name": "3A",
+    "cardName": "♠️3",
+    "isSelect": true,
+    "cardType": 0,
+    "cardNum": 3
+   }
+  },
+  {
+   "card2": {
+    "cardType": 0,
+    "cardNum": 3,
+    "cardName": "♠️3",
+    "isSelect": true,
+    "name": "3A"
+   },
+   "card1": {
+    "cardNum": 10,
+    "name": "10A",
+    "isSelect": true,
+    "cardName": "♠️10",
+    "cardType": 0
+   },
+   "sortIndex": 37
+  },
+  {
+   "sortIndex": 37,
+   "card1": {
+    "cardName": "♠️9",
+    "isSelect": true,
+    "cardNum": 9,
+    "cardType": 0,
+    "name": "9A"
+   },
+   "card2": {
+    "cardName": "♠️4",
+    "cardType": 0,
+    "isSelect": true,
+    "name": "4A",
+    "cardNum": 4
+   }
+  },
+  {
+   "sortIndex": 37,
+   "card2": {
+    "cardNum": 5,
+    "name": "5A",
+    "cardName": "♠️5",
+    "isSelect": true,
+    "cardType": 0
+   },
+   "card1": {
+    "cardType": 0,
+    "name": "8A",
+    "isSelect": true,
+    "cardNum": 8,
+    "cardName": "♠️8"
+   }
+  },
+  {
+   "card2": {
+    "cardName": "♠️6",
+    "name": "6A",
+    "isSelect": true,
+    "cardNum": 6,
+    "cardType": 0
+   },
+   "sortIndex": 37,
+   "card1": {
+    "cardType": 0,
+    "isSelect": true,
+    "name": "7A",
+    "cardNum": 7,
+    "cardName": "♠️7"
+   }
+  },
+  {
+   "card2": {
+    "isSelect": true,
+    "name": "2A",
+    "cardName": "♠️2",
+    "cardNum": 2,
+    "cardType": 0
+   },
+   "sortIndex": 37,
+   "card1": {
+    "cardType": 0,
+    "name": "1A",
+    "cardName": "♠️1",
+    "isSelect": true,
+    "cardNum": 1
+   }
+  },
+  {
+   "card1": {
+    "cardType": 0,
+    "name": "10A",
+    "cardNum": 10,
+    "isSelect": true,
+    "cardName": "♠️10"
+   },
+   "card2": {
+    "isSelect": true,
+    "cardName": "♠️2",
+    "cardType": 0,
+    "name": "2A",
+    "cardNum": 2
+   },
+   "sortIndex": 42
+  },
+  {
+   "sortIndex": 42,
+   "card1": {
+    "name": "9A",
+    "cardName": "♠️9",
+    "cardType": 0,
+    "isSelect": true,
+    "cardNum": 9
+   },
+   "card2": {
+    "name": "3A",
+    "cardNum": 3,
+    "cardType": 0,
+    "cardName": "♠️3",
+    "isSelect": true
+   }
+  },
+  {
+   "card2": {
+    "cardName": "♠️4",
+    "cardNum": 4,
+    "cardType": 0,
+    "isSelect": true,
+    "name": "4A"
+   },
+   "sortIndex": 42,
+   "card1": {
+    "name": "8A",
+    "cardType": 0,
+    "cardNum": 8,
+    "cardName": "♠️8",
+    "isSelect": true
+   }
+  },
+  {
+   "card2": {
+    "name": "5A",
+    "cardNum": 5,
+    "cardType": 0,
+    "cardName": "♠️5",
+    "isSelect": true
+   },
+   "sortIndex": 42,
+   "card1": {
+    "isSelect": true,
+    "cardType": 0,
+    "cardName": "♠️7",
+    "cardNum": 7,
+    "name": "7A"
+   }
+  },
+  {
+   "sortIndex": 46,
+   "card2": {
+    "isSelect": true,
+    "cardNum": 1,
+    "name": "1A",
+    "cardType": 0,
+    "cardName": "♠️1"
+   },
+   "card1": {
+    "isSelect": true,
+    "cardNum": 10,
+    "name": "10A",
+    "cardType": 0,
+    "cardName": "♠️10"
+   }
+  },
+  {
+   "sortIndex": 46,
+   "card1": {
+    "cardType": 0,
+    "cardNum": 2,
+    "cardName": "♠️2",
+    "isSelect": true,
+    "name": "2A"
+   },
+   "card2": {
+    "isSelect": true,
+    "cardNum": 9,
+    "name": "9A",
+    "cardType": 0,
+    "cardName": "♠️9"
+   }
+  },
+  {
+   "sortIndex": 46,
+   "card1": {
+    "isSelect": true,
+    "name": "3A",
+    "cardType": 0,
+    "cardNum": 3,
+    "cardName": "♠️3"
+   },
+   "card2": {
+    "cardType": 0,
+    "cardNum": 8,
+    "cardName": "♠️8",
+    "name": "8A",
+    "isSelect": true
+   }
+  },
+  {
+   "card2": {
+    "name": "7A",
+    "cardType": 0,
+    "cardName": "♠️7",
+    "isSelect": true,
+    "cardNum": 7
+   },
+   "card1": {
+    "isSelect": true,
+    "name": "4A",
+    "cardNum": 4,
+    "cardType": 0,
+    "cardName": "♠️4"
+   },
+   "sortIndex": 46
+  },
+  {
+   "card1": {
+    "name": "5A",
+    "isSelect": true,
+    "cardType": 0,
+    "cardNum": 5,
+    "cardName": "♠️5"
+   },
+   "card2": {
+    "cardType": 0,
+    "cardNum": 6,
+    "isSelect": true,
+    "name": "6A",
+    "cardName": "♠️6"
+   },
+   "sortIndex": 46
+  },
+  {
+   "sortIndex": 49,
+   "card1": {
+    "name": "1A",
+    "cardName": "♠️1",
+    "cardNum": 1,
+    "cardType": 0,
+    "isSelect": true
+   },
+   "card2": {
+    "isSelect": true,
+    "cardName": "♠️9",
+    "name": "9A",
+    "cardType": 0,
+    "cardNum": 9
+   }
+  },
+  {
+   "card2": {
+    "cardNum": 8,
+    "cardName": "♠️8",
+    "cardType": 0,
+    "name": "8A",
+    "isSelect": true
+   },
+   "card1": {
+    "isSelect": true,
+    "cardType": 0,
+    "name": "2A",
+    "cardNum": 2,
+    "cardName": "♠️2"
+   },
+   "sortIndex": 49
+  },
+  {
+   "sortIndex": 49,
+   "card2": {
+    "cardName": "♠️7",
+    "cardType": 0,
+    "name": "7A",
+    "isSelect": true,
+    "cardNum": 7
+   },
+   "card1": {
+    "cardName": "♠️3",
+    "cardType": 0,
+    "name": "3A",
+    "isSelect": true,
+    "cardNum": 3
+   }
+  },
+  {
+   "card2": {
+    "cardType": 0,
+    "cardName": "♠️6",
+    "isSelect": true,
+    "name": "6A",
+    "cardNum": 6
+   },
+   "card1": {
+    "cardType": 0,
+    "name": "4A",
+    "isSelect": true,
+    "cardNum": 4,
+    "cardName": "♠️4"
+   },
+   "sortIndex": 49
+  }
+ ]
+}

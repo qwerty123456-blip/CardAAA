@@ -1,0 +1,15 @@
+# macOS / Xcode
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive
+
+# Python / local dev
+.venv/
+__pycache__/
+*.pyc
+
+# misc
+*.log

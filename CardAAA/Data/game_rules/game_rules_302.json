@@ -1,0 +1,14 @@
+{
+ "来源": "同门全家桶配置库(幸运星整理 2026-12-15)",
+ "name": "三公[302]",
+ "play_number": "302",
+ "intro": "52张三公(KKK>QQQ>JJJ,JQK均为0点,黑K最大)\r\n（规则以变体名为准：52张三公(KKK>QQQ>JJJ,JQK均为0点,黑K最大)；52张三公(KKK>QQQ>JJJ,JQK为123点,黑K最大)；52张三公(KKK>QQQ>JJJ,JQK均为0点,黑A最大)；52张三公(KKK>QQQ>JJJ,JQK均为0点,10点>9点)；台湾三公(52张,先轮流发两张牌)；三同大三公(52张,三条最大)…）",
+ "peopleNum": 4,
+ "打色": {
+  "xDaSeValue": 1,
+  "yDaSeValue": 10,
+  "zDaSeValue": 20
+ },
+ "变体数": 42,
+ "主变体": "30200"
+}
