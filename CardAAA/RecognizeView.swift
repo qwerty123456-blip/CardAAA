@@ -11,9 +11,19 @@ final class PreviewView: UIView {
 /// 识别会话：把 AVCaptureSession 的输出帧交给 A167Engine.recognize()。
 final class CameraSession: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate {
 
-    @Published var hits: [A167Engine.Hit] = []
+    @Published var hits: [DetectedCard] = []
     @Published var status: String = "未开始"
     @Published var running = false
+
+    struct DetectedCard: Identifiable {
+        let id = UUID()
+        let name: String
+        let score: Float
+        let cx: Float
+        let cy: Float
+        let w: Float
+        let h: Float
+    }
 
     let session = AVCaptureSession()
     private let queue = DispatchQueue(label: "cardaaa.camera.queue")
@@ -82,11 +92,13 @@ final class CameraSession: NSObject, ObservableObject, AVCaptureVideoDataOutputS
             busy = false
             return
         }
-        let hits = A167Engine.shared.recognize(buffer: pixelBuffer)
+        let cards = A167Engine.shared.recognizeWithFace(buffer: pixelBuffer).map {
+            DetectedCard(name: $0.className, score: $0.score, cx: $0.hit.cx, cy: $0.hit.cy, w: $0.hit.w, h: $0.hit.h)
+        }
         busy = false
         DispatchQueue.main.async {
-            self.hits = hits
-            self.status = hits.isEmpty ? "未识别到牌" : "识别到 \(hits.count) 个目标"
+            self.hits = cards
+            self.status = cards.isEmpty ? "未识别到牌" : "识别到 \(cards.count) 个目标"
         }
     }
 }
@@ -104,8 +116,8 @@ struct RecognizeView: View {
                 VStack(alignment: .leading, spacing: 8) {
                     Text(camera.status)
                         .font(.headline)
-                    ForEach(Array(camera.hits.enumerated()), id: \.offset) { _, hit in
-                        Text("\(A167Engine.className(for: hit.classIndex))  conf \(String(format: "%.2f", hit.score))  (\(String(format: "%.2f", hit.cx)), \(String(format: "%.2f", hit.cy)))  \(String(format: "%.2f", hit.w))×\(String(format: "%.2f", hit.h))")
+                    ForEach(camera.hits) { hit in
+                        Text("\(hit.name)  conf \(String(format: "%.2f", hit.score))  (\(String(format: "%.2f", hit.cx)), \(String(format: "%.2f", hit.cy)))  \(String(format: "%.2f", hit.w))×\(String(format: "%.2f", hit.h))")
                             .font(.system(.footnote, design: .monospaced))
                     }
                 }

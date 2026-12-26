@@ -129,6 +129,55 @@ final class AuxModelRunner {
         } catch { return nil }
     }
 
+    /// face 分类阈值（反汇编常量 0.55）；argmax 的 raw 值需 ≥ 此值才返回结果。
+    static let faceConfidenceThreshold = 0.55
+
+    /// 52 类牌名（还原自 CameraModel.faceNames：4 花色 S/H/C/D × 13 点数 A..K，拼接顺序 花色+点数）。
+    static let faceNames: [String] = {
+        let suits = ["S", "H", "C", "D"]
+        let ranks = ["A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"]
+        var out: [String] = []
+        for s in suits { for r in ranks { out.append(s + r) } }
+        return out
+    }()
+
+    /// 对一块裁剪后的图像做 face 分类，返回 (牌名, 置信度)；低于 0.55 返回 nil。
+    func faceClassify(pixelBuffer: CVPixelBuffer) -> (name: String, confidence: Double)? {
+        guard let outs = predictImage("face", pixelBuffer: pixelBuffer),
+              let arr = outs["var_79"], arr.count == 52 else { return nil }
+        var best = -Double.greatestFiniteMagnitude
+        var bestIdx = 0
+        for i in 0..<52 {
+            let v = arr[i].doubleValue
+            if v > best { best = v; bestIdx = i }
+        }
+        guard best >= AuxModelRunner.faceConfidenceThreshold else { return nil }
+        guard bestIdx < AuxModelRunner.faceNames.count else { return nil }
+        return (AuxModelRunner.faceNames[bestIdx], best)
+    }
+
+    /// 按 rect 裁剪后做 face 分类（对应原 CameraModel.faceClassify 的 (pb, rect)）。
+    /// rect 使用像素坐标（左上原点）；面积过小（< 20×20）直接返回 nil，与原代码一致。
+    func faceClassify(buffer: CVPixelBuffer, rect: CGRect) -> (name: String, confidence: Double)? {
+        guard rect.width >= 20, rect.height >= 20 else { return nil }
+        let ci = CIImage(cvPixelBuffer: buffer)
+        let cropped = ci.cropped(to: rect).transformed(by: CGAffineTransform(translationX: -rect.origin.x, y: -rect.origin.y))
+        var out: CVPixelBuffer?
+        let w = 96, h = 144
+        let attrs: [CFString: Any] = [
+            kCVPixelBufferPixelFormatTypeKey: kCVPixelFormatType_32BGRA,
+            kCVPixelBufferWidthKey: w, kCVPixelBufferHeightKey: h,
+            kCVPixelBufferIOSurfacePropertiesKey: [:] as [String: Any]
+        ]
+        CVPixelBufferCreate(kCFAllocatorDefault, w, h, kCVPixelFormatType_32BGRA, attrs as CFDictionary, &out)
+        guard let dst = out else { return nil }
+        // 把裁剪区域拉伸到 96×144（face 模型输入尺寸）。
+        let sx = CGFloat(w) / rect.width, sy = CGFloat(h) / rect.height
+        let scaled = cropped.transformed(by: CGAffineTransform(scaleX: sx, y: sy))
+        ciContext.render(scaled, to: dst, bounds: CGRect(x: 0, y: 0, width: w, height: h), colorSpace: CGColorSpaceCreateDeviceRGB())
+        return faceClassify(pixelBuffer: dst)
+    }
+
     /// 自检：加载 4 个辅助模型并报告结果。
     func selfTest() -> [String] {
         var lines: [String] = []

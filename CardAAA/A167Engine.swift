@@ -250,6 +250,26 @@ final class A167Engine {
         return decode(outputs: outs)
     }
 
+    /// 带 face 二次确认的识别：每个命中框裁剪出来后用 face 模型（96×144）分类，
+    /// 若 face 结果通过阈值（0.55）则用 face 牌名覆盖 classIndex 对应的标签。
+    func recognizeWithFace(buffer: CVPixelBuffer) -> [(className: String, score: Float, hit: Hit)] {
+        let hits = recognize(buffer: buffer)
+        if hits.isEmpty { return [] }
+        let w = Double(CVPixelBufferGetWidth(buffer))
+        let h = Double(CVPixelBufferGetHeight(buffer))
+        var out: [(String, Float, Hit)] = []
+        for hit in hits {
+            let rect = CGRect(x: Double(hit.rect.minX) * w, y: Double(hit.rect.minY) * h,
+                              width: Double(hit.rect.width) * w, height: Double(hit.rect.height) * h)
+            var name = A167Engine.className(for: hit.classIndex)
+            if let face = AuxModelRunner.shared.faceClassify(buffer: buffer, rect: rect) {
+                name = face.name
+            }
+            out.append((name, hit.score, hit))
+        }
+        return out
+    }
+
     /// 把三个输出头解码成 Hit 列表。
     /// 结构对应 A167Engine.recognize() 的反汇编：
     ///   - p_1: [1, 255, 20, 20]，p_4: [1, 255, 10, 10]，p_2: [1, 255, 5, 5]
