@@ -178,6 +178,37 @@ final class AuxModelRunner {
         return faceClassify(pixelBuffer: dst)
     }
 
+    /// fan 检测：返回相对于原图的归一化框（已 NMS，按置信度降序）。
+    func detectFan(pixelBuffer: CVPixelBuffer) -> [FanBox] {
+        guard let outs = predictImage("fan", pixelBuffer: pixelBuffer),
+              let arr = outs["var_1180"] ?? outs.values.first else { return [] }
+        let w = CVPixelBufferGetWidth(pixelBuffer)
+        let h = CVPixelBufferGetHeight(pixelBuffer)
+        guard w > 0, h > 0 else { return [] }
+        let scale = min(640.0 / Double(w), 640.0 / Double(h))
+        let padX = (640.0 - Double(w) * scale) * 0.5
+        let padY = (640.0 - Double(h) * scale) * 0.5
+        return FanDetector.decode(output: arr, originalWidth: w, originalHeight: h,
+                                  scale: scale, padX: padX, padY: padY)
+    }
+
+    /// fan 检出框 → 按框裁剪 → face 分类，得到 (牌名, 置信度, 归一化矩形)。
+    /// face 未过阈值时名字回退为 "F\(classIndex)"。
+    func classifyFanBoxes(pixelBuffer: CVPixelBuffer) -> [(name: String, score: Double, rect: CGRect)] {
+        let boxes = detectFan(pixelBuffer: pixelBuffer)
+        let w = CGFloat(CVPixelBufferGetWidth(pixelBuffer))
+        let h = CGFloat(CVPixelBufferGetHeight(pixelBuffer))
+        var out: [(String, Double, CGRect)] = []
+        for b in boxes {
+            let r = b.rectNormalized
+            let rect = CGRect(x: r.minX * w, y: r.minY * h, width: r.width * w, height: r.height * h)
+            var name = "F\(b.classIndex)"
+            if let face = faceClassify(buffer: pixelBuffer, rect: rect) { name = face.name }
+            out.append((name, b.score, r))
+        }
+        return out
+    }
+
     /// 自检：加载 4 个辅助模型并报告结果。
     func selfTest() -> [String] {
         var lines: [String] = []

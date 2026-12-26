@@ -92,8 +92,17 @@ final class CameraSession: NSObject, ObservableObject, AVCaptureVideoDataOutputS
             busy = false
             return
         }
-        let cards = A167Engine.shared.recognizeWithFace(buffer: pixelBuffer).map {
+        var cards = A167Engine.shared.recognizeWithFace(buffer: pixelBuffer).map {
             DetectedCard(name: $0.className, score: $0.score, cx: $0.hit.cx, cy: $0.hit.cy, w: $0.hit.w, h: $0.hit.h)
+        }
+        // A167M 没检出时，回退到 CardShuffler 原生链路：fan 检测 → 裁剪 → face 分类。
+        if cards.isEmpty {
+            let fan = AuxModelRunner.shared.classifyFanBoxes(pixelBuffer: pixelBuffer)
+            cards = fan.map { item in
+                DetectedCard(name: item.name, score: Float(item.score),
+                             cx: Float(item.rect.midX), cy: Float(item.rect.midY),
+                             w: Float(item.rect.width), h: Float(item.rect.height))
+            }
         }
         busy = false
         DispatchQueue.main.async {

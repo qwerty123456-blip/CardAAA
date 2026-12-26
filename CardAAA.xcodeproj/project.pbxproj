@@ -15,6 +15,7 @@
 		B00000060000000000000001 /* RuleLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000070000000000000001 /* RuleLibrary.swift */; };
 		B00000070000000000000001 /* RecognizeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000080000000000000001 /* RecognizeView.swift */; };
 		B00000080000000000000001 /* AuxModelRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000090000000000000001 /* AuxModelRunner.swift */; };
+		B00000090000000000000001 /* FanDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F000000A0000000000000001 /* FanDetector.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -28,6 +29,7 @@
 		F00000070000000000000001 /* RuleLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleLibrary.swift; sourceTree = "<group>"; };
 		F00000080000000000000001 /* RecognizeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecognizeView.swift; sourceTree = "<group>"; };
 		F00000090000000000000001 /* AuxModelRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuxModelRunner.swift; sourceTree = "<group>"; };
+		F000000A0000000000000001 /* FanDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FanDetector.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -61,6 +63,7 @@
 				F00000070000000000000001 /* RuleLibrary.swift */,
 				F00000080000000000000001 /* RecognizeView.swift */,
 				F00000090000000000000001 /* AuxModelRunner.swift */,
+				F000000A0000000000000001 /* FanDetector.swift */,
 			);
 			path = CardAAA;
 			sourceTree = "<group>";
@@ -149,6 +152,7 @@
 				B00000060000000000000001 /* RuleLibrary.swift in Sources */,
 				B00000070000000000000001 /* RecognizeView.swift in Sources */,
 				B00000080000000000000001 /* AuxModelRunner.swift in Sources */,
+				B00000090000000000000001 /* FanDetector.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
