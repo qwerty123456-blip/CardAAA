@@ -363,9 +363,11 @@ final class A167Engine {
         } else {
             lines.append("A167M 模型加载成功")
         }
-        // 额外 9 个 AAAA 模型（ExtraModelRunner）
+        // 额外 9 个 AAAA 模型（ExtraModelRunner）与 4 个 CardShuffler 原生辅助模型（AuxModelRunner）
         let extra = ExtraModelRunner.shared.loadAll()
         lines.append(extra ?? "9 个 AAAA 模型全部加载成功")
+        let aux = AuxModelRunner.shared.selfTest()
+        lines.append(contentsOf: aux)
         if let model = model {
             let ins = model.modelDescription.inputDescriptionsByName.keys.sorted()
             let outs = model.modelDescription.outputDescriptionsByName.keys.sorted()
