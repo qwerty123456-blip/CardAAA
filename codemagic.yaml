@@ -41,6 +41,9 @@ workflows:
         # 前提：iPhone 的 UDID 已注册到该 Apple ID 的开发者账号（Codemagic 自动签名会帮你注册）。
         distribution_type: development
         bundle_identifier: com.example.cardaaa
+        # 目标设备（当前这台已通过 USB 连电脑的 iPhone），免费账号把它注册进账号后可装
+        devices:
+          - 000081500016281A2E42401C
       vars:
         XCODE_PROJECT: CardAAA.xcodeproj
         XCODE_SCHEME: CardAAA
@@ -72,7 +75,11 @@ workflows:
             archive 2>&1 | tee archive.log
       - name: Export IPA
         script: |
-          cat > ExportOptions.plist <<'EOF'
+          PROFILE=$(ls ~/Library/MobileDevice/Provisioning\ Profiles/*.mobileprovision 2>/dev/null | head -1)
+          PROFILE_NAME=$(security cms -D -i "$PROFILE" 2>/dev/null | plutil -extract Name raw - 2>/dev/null || true)
+          echo "profile file: $PROFILE"
+          echo "profile name: $PROFILE_NAME"
+          cat > ExportOptions.plist <<EOF
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0">
@@ -81,6 +88,10 @@ workflows:
             <key>signingStyle</key><string>automatic</string>
             <key>compileBitcode</key><false/>
             <key>thinning</key><string>&lt;none&gt;</string>
+            <key>provisioningProfiles</key>
+            <dict>
+              <key>com.example.cardaaa</key><string>${PROFILE_NAME}</string>
+            </dict>
           </dict>
           </plist>
           EOF
