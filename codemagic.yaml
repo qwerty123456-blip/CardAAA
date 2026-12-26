@@ -1,4 +1,4 @@
-workflows:
+﻿workflows:
   ios-simulator:
     name: CardAAA iOS Simulator (unsigned)
     instance_type: mac_mini_m2
@@ -41,14 +41,9 @@ workflows:
         # 前提：iPhone 的 UDID 已注册到该 Apple ID 的开发者账号（Codemagic 自动签名会帮你注册）。
         distribution_type: development
         bundle_identifier: com.example.cardaaa
-        # 目标设备（当前这台已通过 USB 连电脑的 iPhone），免费账号把它注册进账号后可装
-        devices:
-          - 000081500016281A2E42401C
       vars:
         XCODE_PROJECT: CardAAA.xcodeproj
         XCODE_SCHEME: CardAAA
-        # 留空时 Codemagic 用签名的 Team ID；如需固定可填 10 位 Team ID
-        DEVELOPMENT_TEAM: ""
     scripts:
       - name: Show Xcode version
         script: xcodebuild -version
