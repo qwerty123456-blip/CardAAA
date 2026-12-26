@@ -29,3 +29,61 @@ workflows:
     artifacts:
       - build.log
       - build/Build/Products/Debug-iphonesimulator/**.app
+
+  ios-device-ipa:
+    name: CardAAA iOS Device IPA (signed)
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    environment:
+      xcode: latest
+      ios_signing:
+        # 在 Codemagic 的 Code signing identities 里上传/生成开发证书与描述文件，
+        # 或在 Teams > Integrations 里连 Apple Developer 账号后由 Codemagic 自动创建。
+        distribution_type: development
+        bundle_identifier: com.example.cardaaa
+      vars:
+        XCODE_PROJECT: CardAAA.xcodeproj
+        XCODE_SCHEME: CardAAA
+    scripts:
+      - name: Show Xcode version
+        script: xcodebuild -version
+      - name: Show signing identities
+        script: security find-identity -v -p codesigning || true
+      - name: Build archive for device
+        script: |
+          set -o pipefail
+          xcodebuild \
+            -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/CardAAA.xcarchive \
+            -allowProvisioningUpdates \
+            CODE_SIGN_STYLE=Automatic \
+            archive 2>&1 | tee archive.log
+      - name: Export IPA
+        script: |
+          cat > ExportOptions.plist <<'EOF'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>method</key><string>development</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>compileBitcode</key><false/>
+            <key>thinning</key><string>&lt;none&gt;</string>
+          </dict>
+          </plist>
+          EOF
+          xcodebuild -exportArchive \
+            -archivePath build/CardAAA.xcarchive \
+            -exportOptionsPlist ExportOptions.plist \
+            -exportPath build/ipa \
+            -allowProvisioningUpdates \
+            2>&1 | tee export.log
+          ls -la build/ipa || true
+    artifacts:
+      - archive.log
+      - export.log
+      - build/ipa/*.ipa
+      - build/CardAAA.xcarchive
