@@ -109,6 +109,27 @@ final class A167Engine {
     static let classCount = 80
     static let anchorCount = 3
 
+    /// 80 类标签表（还原自 CardShuffler 的 A167Engine.slotNames 静态初始化）：
+    /// 4 个花色（S 黑桃 / H 红桃 / C 梅花 / D 方块）× 13 个点数（A,2..10,J,Q,K）= 52 项，
+    /// 后接 4 个特殊槽位 XW/DW/GG/TY，共 56 项；数组容量 80，其余为占位。
+    static let classNames: [String] = {
+        let ranks = ["A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"]
+        let suits = ["S", "H", "C", "D"]
+        var names: [String] = []
+        names.reserveCapacity(80)
+        for s in suits {
+            for r in ranks { names.append(s + r) }
+        }
+        names.append(contentsOf: ["XW", "DW", "GG", "TY"])
+        return names
+    }()
+
+    /// 把模型输出的类别下标映射为牌名（如 "S"+"A" → "SA"）；越界返回原始下标文本。
+    static func className(for index: Int) -> String {
+        if index >= 0 && index < classNames.count { return classNames[index] }
+        return "#\(index)"
+    }
+
     private var model: MLModel?
     private let ciContext = CIContext()
     private let lock = NSLock()
@@ -383,7 +404,7 @@ final class A167Engine {
             guard let h = hits.first else { return "decode 无输出（失败）" }
             let cxOK = abs(h.cx - (0.5 + 4.0) / 20.0) < 0.001
             let cyOK = abs(h.cy - (0.5 + 3.0) / 20.0) < 0.001
-            return "命中 \(hits.count) 个, class=\(h.classIndex), conf=\(String(format: "%.2f", h.score)), 坐标\(cxOK && cyOK ? "正确" : "异常")"
+            return "命中 \(hits.count) 个, 类别=\(A167Engine.className(for: h.classIndex))(\(h.classIndex)), conf=\(String(format: "%.2f", h.score)), 坐标\(cxOK && cyOK ? "正确" : "异常")"
         } catch {
             return "构造失败: \(error)"
         }

@@ -105,7 +105,7 @@ struct RecognizeView: View {
                     Text(camera.status)
                         .font(.headline)
                     ForEach(Array(camera.hits.enumerated()), id: \.offset) { _, hit in
-                        Text("#\(hit.classIndex)  conf \(String(format: "%.2f", hit.score))  (\(String(format: "%.2f", hit.cx)), \(String(format: "%.2f", hit.cy)))  \(String(format: "%.2f", hit.w))×\(String(format: "%.2f", hit.h))")
+                        Text("\(A167Engine.className(for: hit.classIndex))  conf \(String(format: "%.2f", hit.score))  (\(String(format: "%.2f", hit.cx)), \(String(format: "%.2f", hit.cy)))  \(String(format: "%.2f", hit.w))×\(String(format: "%.2f", hit.h))")
                             .font(.system(.footnote, design: .monospaced))
                     }
                 }
