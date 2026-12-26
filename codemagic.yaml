@@ -31,27 +31,35 @@ workflows:
       - build/Build/Products/Debug-iphonesimulator/**.app
 
   ios-device-ipa:
-    name: CardAAA iOS Device IPA (signed)
+    name: CardAAA iOS Device IPA (free Apple ID / development)
     instance_type: mac_mini_m2
     max_build_duration: 90
     environment:
       xcode: latest
       ios_signing:
-        # 在 Codemagic 的 Code signing identities 里上传/生成开发证书与描述文件，
-        # 或在 Teams > Integrations 里连 Apple Developer 账号后由 Codemagic 自动创建。
+        # 免费 Apple ID 只能做 development 签名（7 天有效、最多 3 台设备）。
+        # 前提：iPhone 的 UDID 已注册到该 Apple ID 的开发者账号（Codemagic 自动签名会帮你注册）。
         distribution_type: development
         bundle_identifier: com.example.cardaaa
       vars:
         XCODE_PROJECT: CardAAA.xcodeproj
         XCODE_SCHEME: CardAAA
+        # 留空时 Codemagic 用签名的 Team ID；如需固定可填 10 位 Team ID
+        DEVELOPMENT_TEAM: ""
     scripts:
       - name: Show Xcode version
         script: xcodebuild -version
       - name: Show signing identities
         script: security find-identity -v -p codesigning || true
+      - name: Show signing env
+        script: |
+          echo "TEAM=$DEVELOPMENT_TEAM"
+          ls -la ~/Library/MobileDevice/Provisioning\ Profiles/ 2>/dev/null || true
       - name: Build archive for device
         script: |
           set -o pipefail
+          TEAM_ARG=""
+          if [ -n "$DEVELOPMENT_TEAM" ]; then TEAM_ARG="DEVELOPMENT_TEAM=$DEVELOPMENT_TEAM"; fi
           xcodebuild \
             -project "$XCODE_PROJECT" \
             -scheme "$XCODE_SCHEME" \
@@ -60,6 +68,7 @@ workflows:
             -archivePath build/CardAAA.xcarchive \
             -allowProvisioningUpdates \
             CODE_SIGN_STYLE=Automatic \
+            $TEAM_ARG \
             archive 2>&1 | tee archive.log
       - name: Export IPA
         script: |
